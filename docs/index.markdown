@@ -21,8 +21,6 @@ layout: default
 
 ### <a href="diary/new_diary.html" target="_blank">Diary</a>
 
-<h3 style="margin-left: 2em;"><a href="diary/diary.html" target="_blank">Diary (Legacy)</a></h3>
-
 ### <a href="dump/dump.html" target="_blank">Dump</a>
 
 
