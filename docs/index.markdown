@@ -2,9 +2,6 @@
 layout: default
 ---
 <script src="http://code.jquery.com/jquery-1.4.2.min.js"></script> <script> var x = document.getElementsByClassName("site-footer-credits"); setTimeout(() => { x[0].remove(); }, 10); </script>
-<!--
-[test]({% post_url 2022-05-11-test %})
--->
 ### <a href="one_more_time.html" target="_blank">Watch Later</a>
 
 ### <a href="programming/frame_programming.html" target="_blank">Programming</a>
@@ -15,7 +12,6 @@ layout: default
 
 ### <a href="computer/data_structure/data_structure.html" target="_blank">Data Structure</a>
 
-<!-- ### <a href="computer/operating_system/operating_frame.html" target="_blank">Operating System</a> -->
 ### <a href="computer/operating_system/operating.html" target="_blank">Operating System</a>
 
 ### <a href="computer/organization/organization.html" target="_blank">Computer Organization and Design</a>
@@ -28,196 +24,6 @@ layout: default
 <h3 style="margin-left: 2em;"><a href="diary/diary.html" target="_blank">Diary (Legacy)</a></h3>
 
 ### <a href="dump/dump.html" target="_blank">Dump</a>
-<!--
-### sam1268
-<a href="https://www.youtube.com/watch?v=xwKDL3vBC5U" target="_blank">海上的人</a> <br />
-<a href="https://www.youtube.com/watch?v=gj1aPwqEAv4" target="_blank">浪流連</a> <br />
-<a href="https://www.youtube.com/watch?v=9wy377MJzWg" target="_blank">死亡筆記本</a> <br />
-<a href="https://www.youtube.com/watch?v=ag8EI4CUdtA" target="_blank">雲煙成雨</a> <br />
-<a href="https://www.youtube.com/watch?v=oze6IrV7t9k" target="_blank">藍</a> <br />
-<a href="https://www.youtube.com/watch?v=TLTV9ty_Ngo" target="_blank">嘉賓</a> <br />
-<a href="https://www.youtube.com/watch?v=C7mHc9HCRUc" target="_blank">陰天</a> <br />
-<a href="https://www.youtube.com/watch?v=2VsrZDGvuYs" target="_blank">洋蔥</a> <br />
-<a href="https://www.youtube.com/watch?v=YQpd5CwaZXA" target="_blank">偷走</a> <br />
-<a href="https://www.youtube.com/watch?v=-zANQZ6_8rM" target="_blank">我以為</a> <br />
-<a href="https://www.youtube.com/watch?v=6Bf-zwTPJD4" target="_blank">丟了霓</a> <br />
-<a href="https://www.youtube.com/watch?v=rJOAA7zmZ2M" target="_blank">小酒窩</a> <br />
-<a href="https://www.youtube.com/watch?v=rbNxlPrBdE8" target="_blank">你聽聽就好</a> <br />
-<a href="https://www.youtube.com/watch?v=Vzc5kXyB0T8" target="_blank">專屬天使</a> <br />
-<a href="https://www.youtube.com/watch?v=lIy7ZQ-c_sg" target="_blank">以後別做朋友</a> <br />
-<a href="https://www.youtube.com/watch?v=zdCNtIpkbI0" target="_blank">我的世界沒有你</a> <br />
-<a href="https://www.youtube.com/watch?v=ogKnph3elaI" target="_blank">愛情你比我想的閣較偉大</a> <br />
-<a href="https://www.youtube.com/watch?v=fheRcrjc1dg" target="_blank">走建國路回家但後座少ㄌ泥</a> <br />
-<a href="https://www.youtube.com/watch?v=HsnTxKrNvyo" target="_blank">死了都要爱</a> <br />
-<a href="https://www.youtube.com/watch?v=W2nVYA0riUM" target="_blank">直到世界盡頭</a> <br />
-<a href="https://www.youtube.com/watch?v=u6NoW94yeTs" target="_blank">Eyes nose</a> <br />
-<a href="https://www.youtube.com/watch?v=wCM28TwP4rs" target="_blank">煎熬</a> <br />
-<a href="https://www.youtube.com/watch?v=EFxCeiFKkFk" target="_blank">Why You Gonna Lie</a> <br />
-<a href="https://www.youtube.com/watch?v=zmeqiGWpaSU" target="_blank">Forever Love</a> <br />
-
-
-### bbbb87
-<a href="https://www.youtube.com/watch?v=XprdTvnqVIg" target="_blank">輸了你贏了世界又如何</a><br >
-<a href="https://www.youtube.com/watch?v=xXjNgWPzZVM" target="_blank">(B)與我無關</a> <br />
-<a href="https://www.youtube.com/watch?v=9e1SXw0E3jc" target="_blank">哭了 R~B</a> <br />
-<a href="https://www.youtube.com/watch?v=lRnHHYoGa0s" target="_blank">無人之島</a> <br />
-<a href="https://www.youtube.com/watch?v=DUXAYN4itGk" target="_blank">嘉賓</a> <br />
-<a href="https://www.youtube.com/watch?v=BfGsW070dgQ" target="_blank">(B)嘉賓</a> <br />
-<a href="https://www.youtube.com/watch?v=LSyObqY92L8" target="_blank">(B)嘉賓2</a> <br />
-<a href="https://www.youtube.com/watch?v=eiGdd9sMquU" target="_blank">(B)嘉賓 offcial(88888 9Q衝擊</a> <br />
-<a href="https://www.youtube.com/watch?v=devX-2N-_k4" target="_blank">9Q發版權砲了 (經典MV都要沒了 RRRR</a> <br />
-<a href="https://www.youtube.com/watch?v=3Nug-pYIgg4" target="_blank">那些年</a> <br />
-<a href="https://www.youtube.com/watch?v=ugYnm9n1TgI" target="_blank">丟了你</a> <br />
-<a href="https://www.youtube.com/watch?v=NWsw1Vkum_Y" target="_blank">愛的可能</a> <br />
-<a href="https://www.youtube.com/watch?v=NI_lTsIhhwA" target="_blank">專屬天使</a> <br />
-<a href="https://www.youtube.com/watch?v=HUkquoNR32w" target="_blank">你的情歌</a> <br />
-<a href="https://www.youtube.com/watch?v=m1VzD1A7XDs" target="_blank">海上的人</a> <br />
-<a href="https://www.youtube.com/watch?v=t6ArcdE_MI4" target="_blank">SPOTLIGHT</a> <br />
-<a href="https://www.youtube.com/watch?v=hBeZTX0hZ30" target="_blank">我會很愛妳</a> <br />
-<a href="https://www.youtube.com/watch?v=VwtbQ5CmWtA" target="_blank">阿拉斯加海灣</a> <br />
-<a href="https://www.youtube.com/watch?v=sXkRc24Ww0E" target="_blank">你一定要幸福</a> <br />
-<a href="https://www.youtube.com/watch?v=fIxORGDtDw0" target="_blank">你的酒館對我打了烊</a> <br />
-<a href="https://www.youtube.com/watch?v=NWsw1Vkum_Y" target="_blank">你有你的人生 我有我的旅程</a> <br />
-<a href="https://www.youtube.com/watch?v=e2ts-KA1KrY" target="_blank">(B)地球上最浪漫的一首歌</a> <br />
-<a href="https://www.youtube.com/watch?v=Mav4yvrSlHc" target="_blank">(Ni)地球上最浪漫的一首歌</a> <br />
-<a href="https://www.youtube.com/watch?v=r8TgG5Lw3IU" target="_blank">1212專輯</a> <br />
-<a href="https://www.youtube.com/watch?v=14RRZzyTvLY" target="_blank">倪</a> <br />
-<a href="https://www.youtube.com/watch?v=ugYnm9n1TgI&list=PLoV2p1ZCa0dUSLJ1gvjDmKqaCZmQYCco8" target="_blank">倪的小公主</a> <br />
-<a href="https://www.youtube.com/redirect?event=backstage_event&redir_token=QUFFLUhqbkxod0dkWlFxTGdKYkE2YXE2WHg5Ujd3RkZ1UXxBQ3Jtc0trZnBCMXJNeG90SEdNVEZVdjNwVlBDXzVCVEljcldWWFpFVEp0Y2RIMlRSemRkMlk2WXM4VEUyOEpBdFlsRXBzM0dKbmtud3l1QlBkaEx4VTMxWFR6WTV4X0Zmazg4RElITzV0LW5ZRFdkVnRoY1Ezbw&q=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F1cr7U1Ymgtx1hudabVhqImEKvVb1ZMmX7%3Fusp%3Dsharing" target="_blank">備份釋出(每次看都很難過欸!RRRRRRRBBBBBBBBBBB</a> <br />
-<a href="https://www.youtube.com/watch?v=bATBdc6erXg" target="_blank">丟了倪(阿倪閹割版</a> <br />
-<a href="https://www.youtube.com/watch?v=JXPWjR82L8Y" target="_blank">丟了倪(K7</a> <br />
-<a href="https://www.youtube.com/watch?v=mD9_PcIM0js" target="_blank">嘲笑自己傻得可以~</a> <br />
-<a href="https://www.youtube.com/watch?v=PZZ80gfKXuU" target="_blank">我只是加冰</a> <br />
-
-### Overload Rules
-<a href="https://www.youtube.com/watch?v=AdudcVcMOgg" target="_blank">雙ni出擊</a> <br />
-<a href="https://www.youtube.com/watch?v=W3oWUHt2TPY" target="_blank">蹦米</a> <br />
-<a href="https://www.youtube.com/watch?v=5tD8lAw8lzQ" target="_blank">69兔</a> <br />
-<a href="https://www.youtube.com/watch?v=0aChSfSzhww" target="_blank">520</a> <br />
-<a href="https://www.youtube.com/watch?v=5ra98JaE2cI" target="_blank">520(R哈</a> <br />
-<a href="https://www.youtube.com/watch?v=Jy3-ZDGGztA" target="_blank">520(小雨</a> <br />
-<a href="https://www.youtube.com/watch?v=4HpO3FYCEGs" target="_blank">測謊啊</a> <br />
-<a href="https://www.youtube.com/watch?v=hkp95-r4Ljc" target="_blank">你好</a> <br />
-<a href="https://www.youtube.com/watch?v=p3BqSjS1xBw" target="_blank">兄弟女人</a> <br />
-<a href="https://www.youtube.com/watch?v=JYWm_nivDfA" target="_blank">兄弟女人 again</a> <br />
-<a href="https://www.youtube.com/watch?v=e6fVQ3dZb4M" target="_blank">大談台灣女生</a> <br />
-<a href="https://www.youtube.com/watch?v=cmnKx2gfswM" target="_blank">陳醫師</a> <br />
-<a href="https://www.youtube.com/watch?v=TvHMG53dAGg" target="_blank">2ㄏ2ㄏ</a> <br />
-<a href="https://www.youtube.com/watch?v=hneL2XbFQxs" target="_blank">不要4誠</a> <br />
-<a href="https://www.youtube.com/watch?v=HLVYx81aG4o" target="_blank">自言自語</a> <br />
-<a href="https://www.youtube.com/watch?v=0CY2xnIGLb0" target="_blank">8+9時期</a> <br />
-<a href="https://www.youtube.com/watch?v=bnikzM43h3c" target="_blank">市長勉勵</a> <br />
-<a href="https://www.youtube.com/watch?v=rxrVSVRS_Ck" target="_blank">十大藥頭</a> <br />
-<a href="https://www.youtube.com/watch?v=Lc0W60S5vV0" target="_blank">RB生日會</a> <br />
-<a href="https://www.youtube.com/watch?v=BYPu6kjn8jo" target="_blank">車車世界</a> <br />
-<a href="https://www.youtube.com/watch?v=i-iq4Isn4Cg" target="_blank">戲謔派對</a> <br />
-<a href="https://www.youtube.com/watch?v=cPFhQU0v364" target="_blank">分手發瘋了</a> <br />
-<a href="https://www.youtube.com/watch?v=XTekN6XUvqA" target="_blank">丟了倪 丟了霓</a> <br />
-<a href="https://www.youtube.com/watch?v=CupZPP7abb8" target="_blank">倪有倪的人生</a> <br />
-<a href="https://www.youtube.com/watch?v=c4BzPDwLOU8" target="_blank">放膽去追</a> <br />
-<a href="https://www.youtube.com/watch?v=ux0lx89C51E" target="_blank">戰力指數飆起來</a> <br />
-<a href="https://www.youtube.com/watch?v=FycTfcNe4b8" target="_blank">小霓</a> <br />
-<a href="https://www.youtube.com/watch?v=aHlvmW7TXFk" target="_blank">連士兵</a> <br />
-<a href="https://www.youtube.com/watch?v=cRnJCsrGU0Y" target="_blank">精神答數</a> <br />
-<a href="https://www.youtube.com/watch?v=T0rm3hwY8lk" target="_blank">阿倪和9Q玩遊戲</a> <br />
-<a href="https://www.youtube.com/watch?v=MuO9Dliddl8" target="_blank">緣分測試</a> <br />
-<a href="https://www.youtube.com/watch?v=s2J3zWK3uSQ" target="_blank">RB那晚真的很難過(認真</a> <br />
-<a href="https://www.youtube.com/watch?v=sNDA7kJq3rA" target="_blank">RB測謊</a> <br />
-<a href="https://www.youtube.com/watch?v=SDtPi6kbcww" target="_blank">有點期待</a> <br />
-<a href="https://www.youtube.com/watch?v=qNCbjd9r_kE" target="_blank">太難過了吧</a> <br />
-<a href="https://www.youtube.com/watch?v=9SYx5fZo5Bs" target="_blank">好啦 RB</a> <br />
-<a href="https://www.youtube.com/watch?v=7juGn-kXFKE" target="_blank">不想知道</a> <br />
-<a href="https://www.youtube.com/watch?v=Rq0ytvvtrdw" target="_blank">全與我無關</a> <br />
-<a href="https://www.youtube.com/watch?v=z1gI4yjHOLU" target="_blank">遠距音樂課</a> <br />
-<a href="https://www.youtube.com/watch?v=OMAlQQSWJHM" target="_blank">RB粉專弄好了</a> <br />
-<a href="https://www.youtube.com/watch?v=zSf12rwQ5G4" target="_blank">賭博默示錄</a> <br />
-<a href="https://www.youtube.com/watch?v=amrKkdY1KQ8" target="_blank">RB爸爸選媳婦</a> <br />
-<a href="https://www.youtube.com/watch?v=3DU_m7Y1j2g" target="_blank">RB call in環節</a> <br />
-<a href="https://www.youtube.com/watch?v=ZGuKpXmq6oE" target="_blank">RB call in. feat. 超負荷</a> <br />
-<a href="https://www.youtube.com/watch?v=kZ_wcPYU2Fc" target="_blank">RB call in 瘋人院</a> <br />
-<a href="https://www.youtube.com/watch?v=IAaeccb1CUk" target="_blank">RB call in. 有料士庭</a> <br />
-<a href="https://www.youtube.com/watch?v=hnwCZmV30Ww" target="_blank">西門的魚叉已經準備好了</a> <br />
-<a href="https://www.youtube.com/watch?v=Aq-6qGptp2I" target="_blank">千古罪人 超負荷</a> <br />
-<a href="https://www.youtube.com/watch?v=U5s3axHnD14" target="_blank">阿盛就就最挺兄弟</a> <br />
-<a href="https://www.youtube.com/watch?v=XTekN6XUvqA" target="_blank">阿盛沒想到吧 搞到自己啦</a> <br />
-<a href="https://www.youtube.com/watch?v=VcZj3JfvPOA" target="_blank">R~哈 盛</a> <br />
-<a href="https://www.youtube.com/watch?v=gcOlKbO6tSM" target="_blank">R~哈 B</a> <br />
-<a href="https://www.youtube.com/watch?v=AWDwXUGgj48" target="_blank">青木瓜四物飲</a> <br />
-<a href="https://www.youtube.com/watch?v=fi_E9VWSVzo" target="_blank">阿倪怎麼在對面啊</a> <br />
-<a href="https://www.youtube.com/watch?v=JZ2V1OY5-t0" target="_blank">阿尼阿尼</a> <br />
-<a href="https://www.youtube.com/watch?v=Wy8ED_uNTrs" target="_blank">阿尼阿尼520(太難過了啦</a> <br />
-<a href="https://www.youtube.com/watch?v=ZWMIlmPAeNo" target="_blank">快給我下載喔</a> <br />
-<a href="https://www.youtube.com/watch?v=zgy68Yxuhvw" target="_blank">誠誠兒</a> <br />
-<a href="https://www.youtube.com/watch?v=EZNurWVeIgs" target="_blank">連世萱</a> <br />
-<a href="https://www.youtube.com/watch?v=2F1_oZDAfxo" target="_blank">頂級美女</a> <br />
-<a href="https://www.youtube.com/watch?v=F6hmTnQZ0Ak" target="_blank">沒有再臭</a> <br />
-<a href="https://www.youtube.com/watch?v=5ngr3K3P5uI" target="_blank">有人在C喔 抓到</a> <br />
-<a href="https://www.youtube.com/watch?v=6O3aUys5bec" target="_blank">+++</a> <br />
-<a href="https://www.youtube.com/watch?v=hZE-t4l0D-U" target="_blank">跟老闆出去爽</a> <br />
-<a href="https://www.youtube.com/watch?v=aOCi0KdwJC4" target="_blank">偷喝老闆水</a> <br />
-<a href="https://www.youtube.com/watch?v=VQdwWPsGYA4" target="_blank">旅人救世劍</a> <br />
-<a href="https://www.youtube.com/watch?v=2ikySjJEzQw" target="_blank">阿蝶興奮什麼</a> <br />
-<a href="https://www.youtube.com/watch?v=Ktu-KAuf1zY" target="_blank">RB這邊衝了啦</a> <br />
-<a href="https://www.youtube.com/watch?v=VGagBUYk31A" target="_blank">RB 我們都懂 真的</a> <br />
-<a href="https://www.youtube.com/watch?v=1kyNV4EG_IQ" target="_blank">半個音樂人欸 沒懂得珍惜</a> <br />
-<a href="https://www.youtube.com/watch?v=EX_I3X8Gca0" target="_blank">阿倪之亂</a> <br />
-<a href="https://www.youtube.com/watch?v=JuGCGNASjlk" target="_blank">白噪音之亂</a> <br />
-<a href="https://www.youtube.com/watch?v=nuhPgRrixwk" target="_blank">歐文之亂</a> <br />
-<a href="https://www.youtube.com/watch?v=iATxiv9yk_U" target="_blank">歐文之亂 2</a> <br />
-<a href="https://www.youtube.com/watch?v=E6T-h0laBss" target="_blank">我是誰</a> <br />
-<a href="https://www.youtube.com/watch?v=PkU_As-FcAU" target="_blank">歐文是誰</a> <br />
-<a href="https://www.youtube.com/watch?v=SJnglsZC9eA" target="_blank">我就要你好好的</a> <br />
-<a href="https://www.youtube.com/watch?v=-sI_t9-kafw" target="_blank">阿樂之亂</a> <br />
-<a href="https://www.youtube.com/watch?v=Yj35kcObhDo" target="_blank">妹妹之亂</a> <br />
-<a href="https://www.youtube.com/watch?v=PY5V9IihXMM" target="_blank">妹妹之亂 2</a> <br />
-<a href="https://www.youtube.com/watch?v=fCwZF22sQqg" target="_blank">作康之亂</a> <br />
-<a href="https://www.youtube.com/watch?v=FhchgjGbvmY" target="_blank">夢橙之亂</a> <br />
-<a href="https://www.youtube.com/watch?v=e1US_wrN1Q8" target="_blank">六道仙人</a> <br />
-<a href="https://www.youtube.com/watch?v=qEDw1zY9OBI" target="_blank">無限月讀</a> <br />
-<a href="https://www.youtube.com/watch?v=Z4RL6cDksF4" target="_blank">RB 這裡放膽去追</a> <br />
-<a href="https://www.youtube.com/watch?v=6OthXoYxKUs" target="_blank">細節拉滿</a> <br />
-<a href="https://www.youtube.com/watch?v=nSrNHEYllFo" target="_blank">忘記關視訊</a> <br />
-<a href="https://www.youtube.com/watch?v=xTT7weNS_oU" target="_blank">西門大談合約事件</a> <br />
-<a href="https://www.youtube.com/watch?v=_FlTzixCz28" target="_blank">說得好</a> <br />
-<a href="https://www.youtube.com/watch?v=GIS9XiFiOw0" target="_blank">頂級熟女</a> <br />
-<a href="https://www.youtube.com/watch?v=CUA4s_Kam6g" target="_blank">項鍊超大</a> <br />
-<a href="https://www.youtube.com/watch?v=aP5nj7npx0o" target="_blank">音樂課</a> <br />
-<a href="https://www.youtube.com/watch?v=GpnDy1JSpQs" target="_blank">新男友</a> <br />
-<a href="https://www.youtube.com/watch?v=DBZ42NjVZmA" target="_blank">我一個人坐就好</a> <br />
-<a href="https://www.youtube.com/watch?v=XX-jaCGXA4c" target="_blank">雙螢幕</a> <br />
-<a href="https://www.youtube.com/watch?v=DVdgzofzjuE" target="_blank">不要學阿倪講話</a> <br />
-<a href="https://www.youtube.com/watch?v=4v27qWBFVxc" target="_blank">大哥圖奇回歸</a> <br />
-<a href="https://www.youtube.com/watch?v=XxRmrWZ3hnU" target="_blank">RB太沒禮貌吧! 人家在看阿盛台欸(手語</a> <br />
-<a href="https://www.youtube.com/watch?v=9E5W-EVXRWA" target="_blank">負荷老弟</a> <br />
-<a href="https://www.youtube.com/watch?v=3BVsRVKCE4A" target="_blank">那次沒有辦好</a> <br />
-<a href="https://www.youtube.com/watch?v=8SAyupZ7vgg" target="_blank">太恐怖了RRRRRRR</a> <br />
-<a href="https://www.youtube.com/watch?v=tJ6UVUVK8zU" target="_blank">經紀人 大雨</a> <br />
-<a href="https://www.youtube.com/watch?v=TRzdLI42hYw" target="_blank">就輸在那兩顆</a> <br />
-<a href="https://www.youtube.com/watch?v=NAkEH2mZ3K8" target="_blank">人機一體</a> <br />
-<a href="https://www.youtube.com/watch?v=gBw6v3Sxy_E" target="_blank">要準備送人去yt</a> <br />
-<a href="https://www.youtube.com/watch?v=M9JAXELqnAs" target="_blank">力量人 晨晨</a> <br />
-<a href="https://www.youtube.com/watch?v=tcQMLpBy398" target="_blank">偷學我們的力量人</a> <br />
-<a href="https://www.youtube.com/watch?v=eXPEt1CFQEQ" target="_blank">阿比生日快樂</a> <br />
-<a href="https://www.youtube.com/watch?v=hvVFvsYwb04" target="_blank">R~~B...</a> <br />
-<a href="https://www.youtube.com/watch?v=a5iwga0Xiyk" target="_blank">派對咖RB</a> <br />
-<a href="https://www.youtube.com/watch?v=6LnvVPoGZ9w" target="_blank">空幹派對咖</a> <br />
-<a href="https://www.youtube.com/watch?v=K16yqk0Ft0U" target="_blank">又舔嘴唇</a> <br />
-<a href="https://www.youtube.com/watch?v=tkZjXn0KVUo" target="_blank">轉學生很囂張嘛</a> <br />
-<a href="https://www.youtube.com/watch?v=O8pdVZj2EmM" target="_blank">陽痿大談</a> <br />
-<a href="https://www.youtube.com/watch?v=gwlrwsp5Pd8" target="_blank">猜猜我是誰</a> <br />
-<a href="https://www.youtube.com/watch?v=uZgFWd_x-Vg" target="_blank">黃老師生氣囉</a> <br />
-<a href="https://www.youtube.com/watch?v=-r8VnoCgwAs" target="_blank">一刀殺進去</a> <br />
-<a href="https://www.youtube.com/watch?v=0V9D4XqMJRw" target="_blank">熊甲之夜</a> <br />
-<a href="https://www.youtube.com/watch?v=f7GNnoRdSs0" target="_blank">One Two San Shi</a> <br />
-
-<a href="https://www.youtube.com/watch?v=zx7pcgHtU4I" target="_blank">O我的天</a> <br />
-<a href="https://www.youtube.com/watch?v=k3UCe1pjOIU" target="_blank">我以為</a> <br />
-<a href="https://www.youtube.com/watch?v=XedeOw8O09U" target="_blank">直到世界的盡頭 (feat.世誠 阿法 威傅 楊坤 張杰)</a> <br />
-<a href="https://www.youtube.com/watch?v=K4MiN3Esahs" target="_blank">Pekora BGM (好音樂日</a> <br />
-<a href="https://www.youtube.com/watch?v=_GnD3OiKIec" target="_blank">阿法Alpha</a> <br />
-<a href="https://www.youtube.com/watch?v=JNEKEfvuwYE" target="_blank">阿法 大布丁 大不大</a> <br />
-<a href="https://www.youtube.com/watch?v=v-ULq6BnIT8" target="_blank">冠緯 - 日不落</a> <br />
--->
 
 
 ## Hello World
@@ -273,9 +79,7 @@ layout: default
 <a href="https://www.youtube.com/watch?v=nyzR6J-D1-0" target="_blank">生命只是物理現象</a> <br />
 <a href="https://www.youtube.com/watch?v=850uLTWXDEk" target="_blank">仁醫</a> <br />
 
-<!-- ### Morphine <img width="5%" height="5%" src="./assets/images/listen.ico" alt="img_music" /> -->
 ### Music <img width="5%" height="5%" src="./assets/images/listen.ico" alt="img_music" />
-<!-- <a href="https://www.youtube.com/watch?v=oCTGXSK9hWo" target="_blank">Here we are again</a> <br /> -->
 <a href="https://www.youtube.com/watch?v=YhjK6n-EOjY" target="_blank">魚</a> <br />
 <a href="https://www.youtube.com/watch?v=_2-QF_Afh1I" target="_blank">借</a> <br />
 <a href="https://www.youtube.com/watch?v=C46SFG6vHHQ" target="_blank">猫</a> <br />
@@ -303,8 +107,6 @@ layout: default
 <a href="https://www.youtube.com/watch?v=QWN8ZnqElq4" target="_blank">無眠</a> <br />
 <a href="https://www.youtube.com/watch?v=xrooMGuRhgY" target="_blank">白羊</a> <br />
 <a href="https://www.youtube.com/watch?v=peEAo2J7SuU" target="_blank">拼圖</a> <br />
-<!-- 隱藏
-<a href="https://www.youtube.com/watch?v=PdX3Fu0dkWI" target="_blank">大海</a> <br /> -->
 <a href="https://www.youtube.com/watch?v=g8VxNPrzIzA" target="_blank">大海</a> <br />
 <a href="https://www.youtube.com/watch?v=TSnhluY4SWw" target="_blank">山海</a> <br />
 <a href="https://www.youtube.com/watch?v=_Y3JpKNVvcc" target="_blank">煙花</a> <br />
