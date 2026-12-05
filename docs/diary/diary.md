@@ -1,3 +1,8 @@
+---
+layout: default
+title: Diary
+permalink: /diary/new_diary.html
+---
 
 ------------------------------------------------------------------------
 
